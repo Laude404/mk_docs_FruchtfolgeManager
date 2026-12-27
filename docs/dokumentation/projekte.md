@@ -22,6 +22,6 @@ Die zuletzt genutzten Projekte findest du unter *Datei → Zuletzt geöffnet*.
 
 ## Aussehen
 
-Der Knopf oben rechts wechselt zwischen hell und dunkel. Unter *Ansicht → Theme* wechselst du das Farbschema. Über „Theme-Ordner öffnen“ kannst du ein eigenes hinterlegen.
+Der Knopf oben rechts wechselt zwischen hell und dunkel.
 
 *Ansicht* blendet außerdem Pflanzen-ToDo und Arbeitskalender ein und aus.
