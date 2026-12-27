@@ -8,15 +8,21 @@ Der Fruchtfolgemanager wird besser, wenn ihn Menschen mit unterschiedlichen Gär
 
 ## Testen
 
-Die Testversion ist für Mitte Januar 2027 geplant. Schreib mir eine E-Mail, wenn du dabei sein möchtest:
+Die Testversion ist für Mitte Januar 2027 geplant. Wenn du dabei sein oder über neue Versionen informiert werden möchtest, trag dich hier ein:
 
-**fruchtfolge.manager@gmail.com**
+[Für Neuigkeiten und Tests eintragen](https://forms.gle/DAe22y2vE8WhStNR9){ .md-button }
+
+Du kannst mir auch einfach eine E-Mail schreiben: **fruchtfolge.manager@gmail.com**
 
 ## Rückmeldung geben
 
 Zur Testversion gibt es einen kurzen Fragebogen. Alle Fragen sind freiwillig. Wenn du lieber frei schreibst, kannst du die Fragen überspringen und direkt in ein Textfeld schreiben, was dir gefällt, was dich stört und was du anders machen würdest.
 
-*Der Fragebogen wird hier verlinkt, sobald die Testversion da ist.* Bis dahin erreicht mich deine Kritik per E-Mail oder unten als Kommentar.
+[Zum Fragebogen](https://forms.gle/Qnhz9a9uVhLEJTBZA){ .md-button }
+
+Die Fragen beziehen sich auf die Testversion, die Mitte Januar 2027 erscheinen soll. Frei schreiben kannst du schon jetzt, auch per E-Mail oder unten als Kommentar.
+
+Beide Formulare laufen über Google. Deine E-Mail-Adresse wird getrennt von deinen Antworten gespeichert.
 
 ## Einen Fehler melden
 
