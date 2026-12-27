@@ -4,6 +4,8 @@ Von der Wunschliste zum fertigen Plan für alle Beete.
 
 In der Tabelle ist jede **Zeile ein Beet** und jede **Spalte eine Saison**.
 
+Beim ersten Start führt dich ein Tutorial in der App durch dieselben Schritte. Du findest es später unter **Hilfe → Tutorial: Erste Schritte**.
+
 ## 1. Pflanzen sammeln
 
 Trage links im **Pflanzen-ToDo** alles ein, was du anbauen möchtest. So hast du den Überblick, was in den Plan soll.
