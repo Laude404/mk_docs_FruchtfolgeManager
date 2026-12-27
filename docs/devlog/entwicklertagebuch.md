@@ -1,3 +1,19 @@
+# Entwicklertagebuch
+
+## 27-12-2026 – Funktionen für die Testversion fertig
+
+Seit dem letzten Eintrag wurde die App neu aufgebaut. Die früheren Bereiche „Fruchtfolge Verteilung“, „Beetplanung“ und „Zyklustabelle“ gibt es nicht mehr, ihre Aufgaben übernehmen Fruchtfolgetabelle und Saisonplanung.
+
+- **Fruchtfolgetabelle:** Vorschläge und Hinweise direkt in der Tabelle, drei Aufbauarten, versetzt anlegen, mehrere Tabellenblätter
+- **Mehrere Kulturen pro Saison** mit Monaten und Anbaupausen
+- **Mischfrucht Vorschläge** mit Angabe, wie gut eine Kombination belegt ist
+- **Saisonplanung** mit Mengen je Beet und Ausgabe als PDF
+- **Arbeitskalender** mit eigenen Aufgaben und Export für andere Kalender
+- **Projekte** speichern und öffnen
+- Neue Gestaltung, hell und dunkel
+
+Nächster Schritt ist die Testversion, siehe [Ausblick](ausblick.md).
+
 ## 31-05-2025 – Fruchtfolgeplanung ausgebaut: Pflanzenliste, Tabellenstruktur & Regelwerk-Vorbereitung
 
 ### **Kurzbeschreibung**
@@ -55,7 +71,7 @@ Details zur Umsetzung
 
 - Modular aufgebautes QSS-Styling ermöglicht zukünftige Anpassungen.
 
-## Nutzen für die Nutzer*innen
+### Nutzen für die Nutzer*innen
 
 Die neue Gestaltung verbessert Lesbarkeit, Orientierung und Bedienkomfort. Nutzer*innen können Informationen schneller erfassen und sich leichter in der App bewegen – besonders bei umfangreichen Planungen.
 Geplante Weiterentwicklungen

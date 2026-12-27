@@ -2,11 +2,10 @@
 
 Der Fruchtfolgemanager entstand aus dem eigenen Bedürfnis, Fruchtfolgen strukturiert und nachhaltig zu planen. Die Grundlage bilden Erkenntnisse aus Fachliteratur, wissenschaftlichen Quellen und Praxiserfahrungen. Das Tool soll nicht nur mir, sondern auch anderen Gärtnerinnen und Gärtnern zur Verfügung stehen – als Beitrag zu einem gesunden und nachhaltigen Bodenaufbau.
 
-Der Fruchtfolgemanager wird dauerhaft kostenlos verfügbar sein.
 ##  Für wen ist das Tool?
 Der Fruchtfolgemanager ist ein Planungstool zur einfachen und schnellen Erstellung von Fruchtfolgen im Gemüsegarten. Es richtet sich besonders an Hobbygärtner*innen, die ihre Anbauplanung effizient gestalten möchten – ohne aufwendig in unvollständigen Pflanzenlisten zu recherchieren oder Zehrertypen und Pflanzenfamilien mühsam abzugleichen.
 
-Das Tool bietet eine strukturierte Darstellung von Fruchtfolgezyklen, die so aufgebaut sind, dass sie problemlos mehrfach verwendet werden können. Eine hinterlegte, praxiserprobte Pflanzenliste bildet die Grundlage, wodurch das Programm auch für Einsteiger*innen leicht verständlich ist.
+Das Tool bietet eine strukturierte Darstellung von Fruchtfolgezyklen, die so aufgebaut sind, dass sie problemlos mehrfach verwendet werden können. Eine hinterlegte Pflanzenliste bildet die Grundlage, wodurch das Programm auch für Einsteiger*innen leicht verständlich ist.
 
 Durch seinen praxisnahen Aufbau unterstützt der Fruchtfolgemanager eine erfolgreiche Planung und Umsetzung im Garten – übersichtlich, nachvollziehbar und zeitsparend.
 
@@ -22,23 +21,15 @@ Online finden sich meist nur vereinfachte Beispiele oder unvollständige Pflanze
 
 ## Was der Fruchtfolgemanager bietet
 
-Der Fruchtfolgemanager ist ein digitales Werkzeug zur Erstellung und Integration von Fruchtfolgen in die Gartenplanung. Er wurde entwickelt, um die Planung zu vereinfachen und praxisnah zu gestalten:
+- Pflanzendaten für 53 Kulturen, die du anpassen und erweitern kannst
+- Vorschläge nach Zehrertyp und Pflanzenfamilie, dazu Gründüngung und Mischfrüchte
+- Hinweise mit Begründung, wenn etwas nicht zusammenpasst. Die Entscheidung bleibt bei dir.
+- Mengen für deine Beetgröße, Arbeitskalender und Ausgabe als PDF
 
-- Umfangreiche, hinterlegte Pflanzendaten
-- Automatische oder manuelle Erstellung von Fruchtfolgen
-- Berücksichtigung von Zehrertypen, Pflanzenfamilien, Gründüngung und Anbauzyklen
-- Anpassung an individuelle Beete
-- Export als übersichtlicher Gartenplan im PDF-Format
+Wie das im Einzelnen geht, steht in der [Dokumentation](dokumentation/index.md). Woher die Angaben stammen, steht unter [Quellen](dokumentation/quellen.md).
 
-So unterstützt der Fruchtfolgemanager nicht nur die Planung, sondern auch die konkrete Umsetzung im Garten – übersichtlich, nachvollziehbar und jederzeit anpassbar.
+## Kostenlos und offen
 
+Der Fruchtfolgemanager ist kostenlos. Er steht unter der freien Lizenz GPLv3. Der Quellcode wird zusammen mit der Testversion veröffentlicht. Mehr dazu unter [Lizenzen](dokumentation/lizenzen.md).
 
-# Unterstützen
-
-!!! info "Damit das Projekt weiter wachsen kann, freue ich mich über Unterstützung:"
-    - **[Fragebogen ausfüllen](#)** – Gib Feedback zur Gartenpraxis und hilf, das Tool bedarfsgerecht weiterzuentwickeln.
-    - **[Als Tester*in anmelden](#)** – Teste Vorabversionen und teile deine Erfahrungen.
-    - **[Spenden](#)** – Wer möchte, kann das Projekt freiwillig finanziell unterstützen.
-    → Zum Spendenlink
-
-Vielen Dank für dein Interesse und deine Unterstützung.
+Am meisten hilft mir im Moment deine Rückmeldung: [Mitmachen](mitmachen.md).

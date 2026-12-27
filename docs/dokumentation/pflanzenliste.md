@@ -1,23 +1,37 @@
-# 1. Pflanzenliste erstellen
+# Pflanzenliste
 
-Um immer einen Überblick zu behalten kann zuerst eine Pflanzenliste erstellt werden. Sie zeigt automatisch an welcher Zehrertyp für die  Pflanze hinterlegt ist.
+Die Pflanzenliste enthält die Daten, mit denen die App rechnet: Familie, Zehrertyp, Termine, Abstände und Saatmengen.
 
----
+![Pflanzenliste](images/pflanzenliste.png)
 
-## Eingabe
-Geben Sie  in das Eingabefeld  Gemüse  ein, die Sie gerne anbauen möchten. Die  Autovervollstänigung schlägt  gleich Pflanzen vor, die in der Datenbank hinterlegt sind. 
+## Bedienung
 
+- **Suchen und sortieren:** Suchfeld nutzen oder auf eine Spaltenüberschrift klicken.
+- **Ändern:** Doppelklick auf Kulturdaten (Termine) oder Anbaudaten (Abstände, Mengen).
+- **Eigene Pflanze:** „Pflanze hinzufügen …“
+- **Löschen:** geht nur, wenn die Pflanze in keiner Tabelle steht.
+- **Orange:** Es sind keine Daten hinterlegt. Die Pflanze lässt sich einplanen, aber Termine oder Mengen fehlen.
 
-## Liste
-Durch das hinzufügen von Pflanzen zur Pflanzenliste werden diese dem Tab "Allgemein" hinzugefügt sowie in einen spezifischen  Zehrertyp-Tab. Somit behält man den Überblick über die Anzahl der Zehertypen die angebaut werden sollen. Dies ist wichtig für eine [optimale Planung](#optimale-planung).
+Mit *Datei → Pflanzenliste auf Standard zurücksetzen …* stellst du den mitgelieferten Stand wieder her.
 
-	
+!!! warning
+    Beim Zurücksetzen gehen deine eigenen Pflanzen und Änderungen verloren.
 
-## Optimale Planung
-Um alle Pflanzen unterbringen zu können, sollten gleich viele Pflanzen von allen Zehrertypen vorhanden sein.
+## Enthaltene Pflanzen
 
-Die Anzahl der Beete die Sie benutzen müssen pro Saison hängt von der Anzahl der Pflanzen ab, und ob sie jede Pflanze mindestens einmal pro Saison anbauen möchten. Detallierte Informationen dazu in [Fruchtfolgeverteilung](./fruchtfolge-verteilung.md).
+| Familie | Starkzehrer | Mittelstarkzehrer | Schwachzehrer | Gründüngung |
+|---|---|---|---|---|
+| Baldriangewächse | | | Feldsalat | |
+| Doldenblütler | Knollensellerie | Fenchel, Karotte, Stangensellerie, Wurzelpetersilie | Dill | |
+| Gänsefußgewächse | | Mangold, Rote Bete, Spinat, Winterspinat | | |
+| Gräser | Zuckermais | | | Winterroggen |
+| Knöterichgewächse | | | | Buchweizen |
+| Korbblütler | | Eisbergsalat, Endivie, Kopfsalat, Schwarzwurzel | | Tagetes |
+| Kreuzblütler | Blumenkohl, Grünkohl, Rotkohl, Spitzkohl, Weißkohl | Kohlrabi, Pak Choi, Radies, Rettich | | Raps, Senf |
+| Kürbisgewächse | Gurke, Kürbis, Melone, Zucchini | | | |
+| Liliengewächse | Porree | Knoblauch, Steckzwiebel | Lauchzwiebel, Schnittlauch | |
+| Nachtschattengewächse | Aubergine, Kartoffel, Paprika, Tomate | | | |
+| Schmetterlingsblütler | | | Bohne, Dicke Bohne, Erbse, Stangenbohne | Inkarnatklee, Klee, Lupine, Wicke, Winterwicke |
+| Wasserblattgewächse | | | | Phacelia |
 
----
-
-Wenn eine Pflanzenliste erstellt wurde können Sie anfangen die Fruchtfolgezyklen zu planen: [Anleitung Fruchtfolge](./fruchtfolge.md)
+Die Familiennamen folgen der im Gartenbau üblichen Einteilung. Botanisch zählen Zwiebel und Porree heute zu den Amaryllisgewächsen, Spinat und Mangold zu den Fuchsschwanzgewächsen.

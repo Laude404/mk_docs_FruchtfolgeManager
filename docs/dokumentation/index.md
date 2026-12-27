@@ -1,28 +1,19 @@
 # Dokumentation
-!!! warning "Fruchtfolge Manager noch nicht öffentlich verfügbar"
-    Der Fruchtfolge Manager ist momentan noch nicht öffentlich verfügbar. 
 
-Diese Dokumentation bietet einen Überblick über die grundlegenden Funktionen der Anwendung sowie eine Anleitung zur Nutzung der einzelnen Module. Ziel ist es die Nutzung des Fruchtfolge Managers nachvollziehbar zu gestalten.
+Diese Seiten beschreiben die App, wie sie in die Testversion kommt.
 
----
+| Ich möchte … | Seite |
+|---|---|
+| die App installieren | [Installation](installation.md) |
+| in wenigen Minuten loslegen | [Erste Schritte](erste-schritte.md) |
+| eine Fruchtfolge für meine Beete anlegen | [Fruchtfolgetabelle](fruchtfolgetabelle.md) |
+| wissen, was nebeneinander passt | [Mischfrucht](mischfrucht.md) |
+| ein Beet mehrmals im Jahr nutzen | [Mehrere Kulturen pro Saison](mehrere-kulturen.md) |
+| wissen, wie viele Pflanzen ich brauche | [Saisonplanung und PDF](saisonplanung.md) |
+| Termine und Aufgaben planen | [Arbeitskalender](arbeitskalender.md) |
+| Pflanzendaten ansehen oder ändern | [Pflanzenliste](pflanzenliste.md) |
+| speichern, öffnen, Tasten nachschlagen | [Projekte und Bedienung](projekte.md) |
+| verstehen, warum die App etwas vorschlägt | [Regeln der Fruchtfolge](regeln.md), [Quellen](quellen.md) |
 
-## Überblick über die Funktionen
-
-- [**Pflanzenliste erstellen**](pflanzenliste.md)  
-  Erstelle eine Liste an Pflanzen die unbedingt angebaut werden sollen. Behalte dadurch den Überblick bei der Erstellung von Fruchtfolgen
-
-- [**Fruchtfolgezyklus erstellen**](./fruchtfolge.md) 
-  Planung von Fruchtfolgen auf Basis von Zehrertypen und Pflanzenfamilien, manuell oder automatisch generiert.
-
-- [**Fruchtfolgezyklen verteilen**](./fruchtfolge-verteilung.md)
-  Zuweisung und Staffelung deiner geplanten Zyklen auf einzelne Beete über mehrere Jahre hinweg.
-
-- [**Detaillierte Beetverteilung**](./beetplanung.md)  
-  Visualisierung und Kontrolle der Beetbelegung pro Jahr mit Angaben zu angebauten Pflanzen .
-
----
-
-## Einstieg
-
-Für neue Nutzer empfiehlt es sich, mit dem Erstellen der Pflanzenliste zu beginnen:  
-[Zur Anleitung: Pflanzenliste erstellen](./pflanzenliste.md)
+!!! note "Richtwerte"
+    Alle Termine, Abstände und Mengen sind Richtwerte. Klima, Boden und Sorte verändern sie. Die Angaben auf der Saatgutpackung und deine eigene Erfahrung gehen vor.

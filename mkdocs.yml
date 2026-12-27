@@ -1,69 +1,72 @@
-site_name: Fruchtfolge Manager
-site_url: https://Fruchtfolgemanager.example
+site_name: Fruchtfolgemanager
+site_url: https://laude404.github.io/mk_docs_FruchtfolgeManager/
+site_description: Kostenlose Windows-App zur Planung von Fruchtfolge, Mischkultur und Saison im Gemüsegarten
 theme:
   name: material
+  language: de
   custom_dir: overrides
   logo: assets/images/Logo.png
   favicon: assets/images/Logo_alphakanal.png
   font:
     text: Nunito Sans
     code: JetBrains Mono
+  features:
+    - navigation.footer
+    - navigation.top
+    - content.tooltips
   palette:
-    #Dark Mode 
     - scheme: slate
       toggle:
         icon: material/weather-sunny
-        name: Dark mode
+        name: Zu hell wechseln
       primary: green
       accent: cyan
-    #Light Mode 
     - scheme: default
       toggle:
         icon: material/weather-night
-        name: Light mode
+        name: Zu dunkel wechseln
       primary: green
       accent: indigo
+
+plugins:
+  - search:
+      lang: de
+  # Legt Schriften beim Bauen auf der eigenen Seite ab, damit Besucher sie nicht von Google laden.
+  - privacy:
+      assets_exclude:
+        - giscus.app/*
 
 markdown_extensions:
   - admonition
   - attr_list
-  - pymdownx.superfences:
-        custom_fences:
-          - name: mermaid
-            class: mermaid
-            format: !!python/name:pymdownx.superfences.fence_code_format
-  - pymdownx.tabbed:
-      alternate_style: true
-      combine_header_slug: true
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
 
 nav:
   - Startseite: index.md
   - Projekt:
       - Über das Projekt: projekt.md
       - Über mich: ueber-mich.md
-      - Unterstützen: unterstuetzen.md
   - Dokumentation:
       - Übersicht: dokumentation/index.md
-      - 1. Pflanzenliste: dokumentation/pflanzenliste.md
-      - 2. Fruchtfolge: dokumentation/fruchtfolge.md
-      - 3. Fruchtfolge Verteilung: dokumentation/fruchtfolge-verteilung.md
-      - 4. Beetplanung: dokumentation/beetplanung.md
-      - Zyklus Tabelle: dokumentation/zyklustabelle.md
-  - Updates: 
-    - Übersicht: devlog/index.md
-    - Entwicklertagebuch: devlog/entwicklertagebuch.md
-    - Geplant: devlog/funktionen-geplant.md
-    - Tool-Vorschau: devlog/tool-preview.md
-  - Umfrage: umfrage.md
-
-extra:
-  comments:
-    provider: giscus
-    giscus: 
-      repo: Laude404/mk_docs_FruchtfolgeManager
-      repo_id: R_kgDOOndb0g
-      category: Q&A
-      category_id: DIC_kwDOOndb0s4CqERG
-      mapping: pathname
-      reactions_enabled: 1
-      theme: dark
+      - Installation: dokumentation/installation.md
+      - Erste Schritte: dokumentation/erste-schritte.md
+      - Fruchtfolgetabelle: dokumentation/fruchtfolgetabelle.md
+      - Mischfrucht: dokumentation/mischfrucht.md
+      - Mehrere Kulturen pro Saison: dokumentation/mehrere-kulturen.md
+      - Saisonplanung und PDF: dokumentation/saisonplanung.md
+      - Arbeitskalender: dokumentation/arbeitskalender.md
+      - Pflanzenliste: dokumentation/pflanzenliste.md
+      - Projekte und Bedienung: dokumentation/projekte.md
+      - Regeln der Fruchtfolge: dokumentation/regeln.md
+      - Quellen: dokumentation/quellen.md
+      - Lizenzen: dokumentation/lizenzen.md
+  - Updates:
+      - Übersicht: devlog/index.md
+      - Entwicklertagebuch: devlog/entwicklertagebuch.md
+      - Ausblick: devlog/ausblick.md
+  - Mitmachen: mitmachen.md

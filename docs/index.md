@@ -1,18 +1,23 @@
-# Home
+# Fruchtfolgemanager
 
-## Fruchtfolgemanager - Dein Planungstool für nachhaltigen Gemüseanbau
+**Plane Fruchtfolge, Mischkultur und Saison für deinen Gemüsegarten in einem Programm.**
 
-Der Fruchtfolgemanager entsteht als praktische Hilfe für alle Hobbygärtner*innen, die ihre Beete effizient und durchdacht planen möchten. Ziel ist es, Fruchtfolgen einfach zu erstellen – ohne mühsames Wälzen von Pflanzenlisten oder das manuelle Abgleichen von Zehrertypen und Pflanzenfamilien.
+Der Fruchtfolgemanager ist eine kostenlose App für Windows. Du trägst ein, was auf welchem Beet wachsen soll. Die App schlägt passende Nachfolger vor und zeigt dir, wenn etwas nicht zusammenpasst, mit Begründung.
 
-Das Tool wird eine benutzerfreundliche Oberfläche bieten, mit der Fruchtfolgen automatisch generiert oder manuell aufgebaut werden können. Hinterlegte Pflanzendaten und ein praxisnaher Aufbau machen die Anwendung auch für Einsteiger*innen leicht verständlich. Die geplanten Zyklen sind so aufgebaut, dass sie langfristig wiederverwendbar sind – für nachhaltiges Gärtnern mit System.
+![Fruchtfolgetabelle mit fünf Beeten](dokumentation/images/fruchtfolgetabelle.png)
 
-Geplant ist außerdem die Möglichkeit, individuelle Gartenpläne als PDF zu exportieren – angepasst an deine Beete, übersichtlich als Liste dargestellt.
+## Was die App kann
 
-Der Fruchtfolgemanager befindet sich aktuell in der Entwicklung. Trag dich gern ein oder schau bald wieder vorbei – und sei unter den Ersten, die ihre Gartenplanung damit einfacher, effizienter und erfolgreicher gestalten.
+- **[Fruchtfolge planen](dokumentation/fruchtfolgetabelle.md):** Vorschläge nach Zehrertyp und Pflanzenfamilie, für beliebig viele Beete.
+- **[Mischfrüchte finden](dokumentation/mischfrucht.md):** Partner für deine Hauptfrucht, mit Anordnung, Zeitpunkt und der Angabe, wie gut die Kombination belegt ist.
+- **[Mehrere Kulturen pro Saison](dokumentation/mehrere-kulturen.md):** Vor-, Haupt- und Nachkultur mit Monaten planen.
+- **[Mengen berechnen](dokumentation/saisonplanung.md):** Pflanzenzahl oder Saatgut je Beet, auch als PDF.
+- **[Arbeiten im Blick behalten](dokumentation/arbeitskalender.md):** Termine und eigene Aufgaben, auch für den Kalender auf dem Handy.
 
-!!! info "Mach mit und unterstütze das Projekt"
-    - **[Tool Preview](./devlog/tool-preview.md)** - Kleine Vorschau was bereits Möglich ist
-    - **[Fragebogen ausfüllen, und Tester*inn werden](umfrage.md)** – Teile deine Erfahrungen und Bedürfnisse. Bekomme im Gegenzug Zugriff auf die Testversion, wenn sie erscheint.
-    - **[Projekt unterstützen](unterstuetzen.md)** – Spende freiwillig zur um die Weiterentwicklung zu unterstützen.
+Pflanzendaten für 53 Kulturen sind enthalten. Du kannst sie ändern und eigene Pflanzen ergänzen.
 
-    Vielen Dank für dein Interesse und deine Unterstützung.
+!!! info "Stand: Testversion in Vorbereitung"
+    Die Testversion ist für Mitte Januar 2027 geplant. Der Download erscheint dann unter [Installation](dokumentation/installation.md). Wenn du mittesten möchtest, melde dich über [Mitmachen](mitmachen.md).
+
+[Zur Dokumentation](dokumentation/index.md){ .md-button .md-button--primary }
+[Mitmachen](mitmachen.md){ .md-button }
