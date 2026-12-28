@@ -2,7 +2,7 @@
 
 ## Was steht in einem Projekt?
 
-Eine Projektdatei (`.ffm`) enthält alle Tabellenblätter mit Beeten und Einstellungen, die Saisonplanung, das Pflanzen-ToDo und deine Aufgaben.
+Eine Projektdatei (`.ffm`) enthält alle Tabellenblätter mit Beeten und Einstellungen, die Saisonplanung, das Pflanzen-ToDo und deine Aufgaben. Ein Doppelklick auf die Datei öffnet sie im Fruchtfolgemanager.
 
 Die **Pflanzenliste gehört nicht dazu**. Sie gilt für alle Projekte auf deinem PC. Hast du eigene Pflanzen angelegt und öffnest das Projekt auf einem anderen PC, fehlen sie dort.
 
