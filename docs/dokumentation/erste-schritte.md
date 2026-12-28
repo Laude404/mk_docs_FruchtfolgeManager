@@ -6,6 +6,8 @@ In der Tabelle ist jede **Zeile ein Beet** und jede **Spalte eine Saison**.
 
 Beim ersten Start führt dich ein Tutorial in der App durch dieselben Schritte. Du findest es später unter **Hilfe → Tutorial: Erste Schritte**.
 
+Möchtest du erst einen fertigen Plan sehen? Wähle **Datei → Beispielprojekt öffnen**.
+
 ## 1. Pflanzen sammeln
 
 Trage links im **Pflanzen-ToDo** alles ein, was du anbauen möchtest. So hast du den Überblick, was in den Plan soll.
