@@ -30,6 +30,6 @@ Wie das im Einzelnen geht, steht in der [Dokumentation](dokumentation/index.md).
 
 ## Kostenlos und offen
 
-Der Fruchtfolgemanager ist kostenlos. Er steht unter der freien Lizenz GPLv3. Der Quellcode wird zusammen mit der Testversion veröffentlicht. Mehr dazu unter [Lizenzen](dokumentation/lizenzen.md).
+Der Fruchtfolgemanager ist kostenlos. Er steht unter der freien Lizenz GPLv3. Der Quellcode steht auf [GitHub](https://github.com/Laude404/Fruchtfolgemanager). Mehr dazu unter [Lizenzen](dokumentation/lizenzen.md).
 
 Am meisten hilft mir im Moment deine Rückmeldung: [Mitmachen](mitmachen.md).
