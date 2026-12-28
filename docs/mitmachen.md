@@ -22,7 +22,7 @@ Zur Testversion gibt es einen kurzen Fragebogen. Alle Fragen sind freiwillig. We
 
 Die Fragen beziehen sich auf die Testversion, die Mitte Januar 2027 erscheinen soll. Frei schreiben kannst du schon jetzt, auch per E-Mail oder unten als Kommentar.
 
-Beide Formulare laufen über Google. Deine E-Mail-Adresse wird getrennt von deinen Antworten gespeichert.
+Beide Formulare laufen über Google. Deine E-Mail-Adresse wird getrennt von deinen Antworten gespeichert. Mehr dazu in der [Datenschutzerklärung](datenschutz.md#formulare).
 
 ## Einen Fehler melden
 

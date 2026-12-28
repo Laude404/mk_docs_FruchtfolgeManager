@@ -1,6 +1,8 @@
 site_name: Fruchtfolgemanager
 site_url: https://laude404.github.io/mk_docs_FruchtfolgeManager/
 site_description: Kostenlose Windows-App zur Planung von Fruchtfolge, Mischkultur und Saison im Gemüsegarten
+# Fußzeile auf jeder Seite
+copyright: <a href="/mk_docs_FruchtfolgeManager/datenschutz/">Datenschutz</a>
 theme:
   name: material
   language: de
@@ -32,9 +34,7 @@ plugins:
   - search:
       lang: de
   # Legt Schriften beim Bauen auf der eigenen Seite ab, damit Besucher sie nicht von Google laden.
-  - privacy:
-      assets_exclude:
-        - giscus.app/*
+  - privacy
 
 markdown_extensions:
   - admonition
@@ -70,4 +70,6 @@ nav:
       - Entwicklertagebuch: devlog/entwicklertagebuch.md
       - Ausblick: devlog/ausblick.md
   - Mitmachen: mitmachen.md
-  - Datenschutz in der App: datenschutz-app.md
+  - Datenschutz:
+      - Webseite und Formulare: datenschutz.md
+      - App: datenschutz-app.md

@@ -33,7 +33,7 @@ Für Formulare und Webseite gelten die Datenschutzerklärungen von [Google](http
 
 ## Was mit deinen Rückmeldungen passiert
 
-Ich nutze sie nur, um Fehler zu beheben und die App zu verbessern. Zur Auswertung nutze ich auch den KI-Dienst Claude, dafür gebe ich die Texte ohne E-Mail-Adressen weiter. Ich lösche deine Angaben, sobald ich sie dafür nicht mehr brauche.
+Ich nutze sie nur, um Fehler zu beheben und die App zu verbessern. Zur Auswertung nutze ich auch den KI-Dienst Claude, Namen und Kontaktdaten entferne ich vorher. Ich lösche deine Angaben, sobald ich sie dafür nicht mehr brauche. Rechtsgrundlagen und Einzelheiten zu den Formularen stehen in der [Datenschutzerklärung der Webseite](datenschutz.md#formulare).
 
 ## Installation über den Microsoft Store
 
@@ -41,4 +41,4 @@ Holst du die App im Microsoft Store, verarbeitet Microsoft dabei Daten nach der 
 
 ## Deine Rechte
 
-Du kannst jederzeit fragen, welche Angaben ich von dir habe, und sie berichtigen oder löschen lassen. Eine E-Mail an fruchtfolge.manager@gmail.com genügt. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren.
+Alle Rechte stehen in der [Datenschutzerklärung der Webseite](datenschutz.md#deine-rechte). Kurz gesagt: Du kannst jederzeit fragen, welche Angaben ich von dir habe, und sie berichtigen oder löschen lassen. Eine E-Mail an fruchtfolge.manager@gmail.com genügt. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren.

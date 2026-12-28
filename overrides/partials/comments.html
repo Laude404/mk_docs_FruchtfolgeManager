@@ -1,19 +1,25 @@
 {% if page.meta.comments %}
-	<div id="giscus_thread" style="margin-top: 2em;">
-		<script src="https://giscus.app/client.js"
-		    data-repo="Laude404/mk_docs_FruchtfolgeManager"
-		    data-repo-id="R_kgDOOndb0g"
-		    data-category="Q&A"
-		    data-category-id="DIC_kwDOOndb0s4CqERG"
-		    data-mapping="pathname"
-		    data-strict="0"
-		    data-reactions-enabled="1"
-		    data-emit-metadata="0"
-		    data-input-position="top"
-		    data-theme="dark"
-		    data-lang="de"
-		    crossorigin="anonymous"
-		    async>
-		</script>
-	</div>
+<!-- Kommentare erst nach Klick laden: Vorher geht keine Verbindung zu giscus.app oder GitHub (siehe datenschutz.md) -->
+<div id="kommentare_bereich" style="margin-top: 1em;">
+	<p>Beim Laden der Kommentare werden Daten wie deine IP-Adresse an giscus.app und GitHub übertragen. <a href="{{ 'datenschutz/' | url }}#kommentare">Mehr dazu</a></p>
+	<button type="button" class="md-button" id="kommentare_laden">Kommentare laden</button>
+</div>
+<script>
+	document.getElementById("kommentare_laden").addEventListener("click", function () {
+		var bereich = document.getElementById("kommentare_bereich");
+		var dunkel = document.body.getAttribute("data-md-color-scheme") === "slate";
+		var skript = document.createElement("script");
+		var angaben = {
+			"repo": "Laude404/mk_docs_FruchtfolgeManager", "repo-id": "R_kgDOOndb0g",
+			"category": "Q&A", "category-id": "DIC_kwDOOndb0s4CqERG",
+			"mapping": "pathname", "strict": "0", "reactions-enabled": "1", "emit-metadata": "0",
+			"input-position": "top", "theme": dunkel ? "dark" : "light", "lang": "de"
+		};
+		skript.src = "https://" + "giscus.app/client.js";
+		skript.crossOrigin = "anonymous";
+		skript.async = true;
+		for (var name in angaben) skript.setAttribute("data-" + name, angaben[name]);
+		bereich.replaceChildren(skript);
+	});
+</script>
 {% endif %}
