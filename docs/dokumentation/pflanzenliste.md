@@ -17,6 +17,16 @@ Mit *Datei → Pflanzenliste auf Standard zurücksetzen …* stellst du den mitg
 !!! warning
     Beim Zurücksetzen gehen deine eigenen Pflanzen und Änderungen verloren.
 
+## Neue Pflanzendaten bei einem Update
+
+Bringt eine neue Version der App neue oder korrigierte Pflanzendaten mit, übernimmt sie diese beim ersten Start und zeigt dir, was sich geändert hat.
+
+- Werte, die du selbst geändert hast, bleiben. Alle anderen werden aktualisiert.
+- Eigene Pflanzen bleiben unverändert.
+- Gelöschte Pflanzen bleiben gelöscht.
+
+Vorher sichert die App deine Pflanzenliste im Ordner `%APPDATA%\FruchtfolgeManager\Sicherungen`. Dort liegen die letzten fünf Stände.
+
 ## Enthaltene Pflanzen
 
 | Familie | Starkzehrer | Mittelstarkzehrer | Schwachzehrer | Gründüngung |
