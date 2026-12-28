@@ -31,7 +31,7 @@ Viele Kulturen brauchen mehrere Jahre Abstand. Die App rechnet mit diesen Werten
 „Nach 4 Jahren“ heißt: Kohl in Saison 1, der nächste Kreuzblütler frühestens in Saison 5.
 
 !!! warning "Wann die App Anbaupausen prüft"
-    Mehrjährige Anbaupausen prüft die App bei **Mehrere Kulturen pro Saison** und im Zusammenhang mit **Mischfrüchten**. In der einfachen Tabelle prüft sie bei Hauptfrüchten nur, ob dieselbe Familie **direkt** aufeinander folgt. Nutze dort für Kohl die Aufbauart K. Auf den Abstand zu Kohlrabi, Pak Choi, Radies und Rettich sowie auf die Pause bei Erbsen achtest du selbst.
+    Mehrjährige Anbaupausen prüft die App bei **Mehrere Kulturen pro Saison** und im Zusammenhang mit **Mischfrüchten**. In der einfachen Tabelle prüft sie bei Hauptfrüchten nur, ob dieselbe Familie **direkt** aufeinander folgt. Nutze dort für Kohl die Aufbauart K oder, mit Gründüngung, GD. Auf den Abstand zu Kohlrabi, Pak Choi, Radies und Rettich sowie auf die Pause bei Erbsen achtest du selbst.
 
 !!! danger "Kohlhernie"
     Ist ein Beet mit Kohlhernie befallen, reichen 4 Jahre nicht. Empfohlen werden mindestens 7 Jahre ohne Kreuzblütler. Das weiß die App nicht, du musst es selbst berücksichtigen.

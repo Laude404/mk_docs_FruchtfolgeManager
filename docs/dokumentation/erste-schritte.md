@@ -18,13 +18,15 @@ Als Beispiel: Weißkohl, Karotte, Bohne, Tomate, Spinat, Feldsalat, Zucchini, St
 
 Die Aufbauart legt fest, wie lang eine Fruchtfolge ist. Du stellst sie in der Spalte **Aufbau** für jedes Beet selbst ein.
 
-| In deiner Liste steht | Aufbauart | Saisons und Beete |
+| Planst du mit Gründüngung? | Aufbauart | Saisons und Beete |
 |---|---|---|
-| Kohl (Weiß-, Rot-, Spitz-, Grün- oder Blumenkohl) | **K** | 6 |
-| Gründüngung, zum Beispiel Phacelia | **GD** | 4 |
-| Keins von beiden | **G** | 3 |
+| Ja, zum Beispiel mit Phacelia | **GD** für alles, auch für Kohl | 4 |
+| Nein, Kohl (Weiß-, Rot-, Spitz-, Grün- oder Blumenkohl) | **K** | 6 |
+| Nein, alles andere | **G** | 3 |
 
-Hast du Kohl **und** Gründüngung, plane zwei Fruchtfolgen: eine mit K und eine mit GD.
+Kohl braucht 4 Jahre Anbaupause. Bei GD ist sie durch die 4 Saisons schon eingehalten, bei G nicht. Deshalb kommt Kohl ohne Gründüngung in eine eigene Fruchtfolge mit K.
+
+Gründüngung baut den Boden auf, dafür erntest du auf dem Beet in dieser Saison nichts. Mit K und G zusammen wächst überall in jeder Saison Gemüse.
 
 !!! tip "Reichen deine Beete?"
     Damit jede Pflanze in jeder Saison wächst, braucht eine Fruchtfolge so viele Beete, wie sie Saisons hat. K und G zusammen sind 9 Beete. Hast du weniger, lass Beete weg. Dann wächst nicht jede Pflanze in jeder Saison.
@@ -45,11 +47,18 @@ Pflanzen mit einem ✓ stehen schon in der Tabelle. Im Bild fehlen noch Zucchini
 
 Mach weiter, bis jede Pflanze ein ✓ hat. Wie viele Fruchtfolgen du brauchst, hängt von deiner Liste ab: G bietet Platz für 3 Pflanzen, GD für 4 und K für 6.
 
-## 5. Kurze Fruchtfolgen verlängern
+## 5. Fruchtfolgen ganz durchlaufen lassen
 
-Diesen Schritt brauchst du nur, wenn nach einer Fruchtfolge noch Saisons leer sind. Das ist zum Beispiel bei G so, wenn die Tabelle 6 Saisons hat.
+Jede Fruchtfolge soll mit einem ganzen Zyklus enden. Stelle dafür unter *Einstellungen → Saisons* die passende Zahl ein:
 
-Klicke mit der **rechten Maustaste auf das Beet** und wähle „Zyklus kopieren“. Die Fruchtfolge läuft dann von vorn weiter. Kommen dabei Saisons dazu, stelle die Zahl unter *Einstellungen → Saisons* wieder zurück.
+| Aufbauarten in deinem Plan | Saisons |
+|---|---|
+| nur G | 3 |
+| nur GD | 4 |
+| K, oder K und G | 6 |
+| G und GD | 12 |
+
+Sind danach noch Saisons leer, klicke mit der **rechten Maustaste auf das Beet** und wähle „Zyklus kopieren“. Die Fruchtfolge läuft dann von vorn weiter. Wiederhole das, bis alle Saisons gefüllt sind.
 
 ## 6. Auf alle Beete verteilen
 
