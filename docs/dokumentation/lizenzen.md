@@ -8,7 +8,7 @@ Der Fruchtfolgemanager steht unter der [GNU General Public License, Version 3](h
 - Du darfst sie weitergeben und verändern. Gibst du eine veränderte Fassung weiter, muss sie ebenfalls unter der GPLv3 stehen und der Quellcode verfügbar sein.
 - Es gibt keine Gewährleistung.
 
-Der Quellcode wird zusammen mit der Testversion veröffentlicht.
+Der Quellcode liegt der installierten App als `Quellcode.zip` bei.
 
 Das Logo habe ich mit Hilfe von KI erstellt.
 

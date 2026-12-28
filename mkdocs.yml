@@ -5,8 +5,8 @@ theme:
   name: material
   language: de
   custom_dir: overrides
-  logo: assets/images/Logo.png
-  favicon: assets/images/Logo_alphakanal.png
+  logo: assets/images/Fruchtfolgemanager.png
+  favicon: assets/images/favicon.png
   font:
     text: Nunito Sans
     code: JetBrains Mono
