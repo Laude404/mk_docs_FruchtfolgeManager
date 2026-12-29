@@ -39,7 +39,7 @@ Bei der Aufbauart K gibt es zwei Starkzehrer. Nur einer davon darf ein Kohl sein
 
 ![Erste Fruchtfolge, im Pflanzen-ToDo fehlen noch drei Pflanzen](images/todo-erste-fruchtfolge.png)
 
-Du darfst auch etwas anderes eintragen. Passt es nicht, wird das Feld **orange**. Halte die Maus darüber, dann steht dort der Grund.
+Du darfst auch etwas anderes eintragen. Passt es nicht, wird das Feld **orange** und bekommt ein **rotes Ausrufezeichen**. Klicke darauf, dann steht dort der Grund.
 
 ## 4. Weitere Fruchtfolgen, bis nichts mehr fehlt
 
@@ -78,4 +78,5 @@ Mit <kbd>Strg</kbd> + <kbd>S</kbd> speicherst du alles in einer Projektdatei. Ei
 
 - Pflanzen nebeneinander setzen: [Mischfrucht](mischfrucht.md)
 - Beete mehrmals im Jahr nutzen: [Mehrere Kulturen pro Saison](mehrere-kulturen.md)
+- Kompost planen: [Humus und Kompost](auswertung.md)
 - Plan ausdrucken: [Saisonplanung und PDF](saisonplanung.md)

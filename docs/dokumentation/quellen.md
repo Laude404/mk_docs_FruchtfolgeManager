@@ -9,6 +9,17 @@ Findest du einen Fehler, freue ich mich über einen [Hinweis](../mitmachen.md).
 - Landwirtschaftskammer Schleswig-Holstein (2020): [Fruchtfolge im Garten](https://www.lksh.de/fileadmin/PDFs/Gartenbau/Fruchtfolge_im_Garten.pdf). Pflanzenfamilien, Zehrertypen (Beispiele), Anbaupausen für Kreuzblütler und Erbsen.
 - Natur im Garten / Land Burgenland (2022): [Fruchtfolge im Gemüsegarten](https://www.burgenland.at/fileadmin/user_upload/NiG_BGLD_Fruchtfolge_im_Gemuesegarten.pdf)
 
+- FiBL (Bio Suisse): [Bodenschutz und Fruchtfolge](https://www.fibl.org/fileadmin/documents/shop/1432-bodenschutz.pdf). Hauptkultur ab 14 Wochen, Mindestabstand zwischen Hauptkulturen.
+- Agroscope (2004): [Fruchtfolge im Freiland-Gemüsebau](https://ira.agroscope.ch/en-US/Page/Einzelpublikation/Download?einzelpublikationId=1458). Pausen einzelner Arten, Selbstverträglichkeit, Kohlhernie.
+
+## Humus und Kompost
+
+- Bayerische Landesanstalt für Landwirtschaft (2014): [Humusbilanz-Methode](https://www.lfl.bayern.de/mam/cms07/iab/dateien/humusbilanz_beratung_bleistift-version_nov_2014_2.pdf). Humuswerte der Kulturen für ökologischen Anbau, Bewertung der Bilanz.
+- DLR Westerwald-Osteifel: [Humusbilanzierung](https://www.dlr.rlp.de/Internet/global/themen.nsf/709b576c2b654400c1257074003f39ca/0578c0312a51a798c125703e00414a57/$FILE/Humusbilanz.pdf). Humuswirkung von Kompost.
+- Bayerische Gartenakademie (LWG): [Kompostverwendung im Garten](https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/1204_info_bf.pdf). Mengen im Garten, Phosphat.
+
+Nicht in den Quellen genannte Pflanzen sind nach ähnlichen Kulturen eingeordnet, zum Beispiel Wurzelpetersilie wie Karotte. Die Werte für Lupine und Tagetes sind geschätzt.
+
 ## Mischkultur
 
 Eine vollständige, durch Versuche belegte Tabelle für den Gemüsegarten war nicht zu finden. Deshalb zeigt die App bei jeder Kombination an, [wie sicher sie ist](mischfrucht.md#wie-sicher-ist-ein-vorschlag).
@@ -49,6 +60,8 @@ Eine vollständige, durch Versuche belegte Tabelle für den Gemüsegarten war ni
 - NABU Bremen: Gemüseportrait Dicke Bohne
 
 Ergänzend: Hazera, Bingenheimer Saatgut, Bobby-Seeds, samen.de, meine-ernte.de, Gartenjournal, Öko-Test, OBI, web.de.
+
+**Erntedauer:** Bayerische Gartenakademie (Merkblätter 2012, 2111 und 2155), BZL, AELF Abensberg-Landshut, Gartenakademie Rheinland-Pfalz, Hortipendium, Julius Kühn-Institut (Gurke), LfULG Sachsen (Zuckermais). Bei knapp der Hälfte der Gemüse gab es keine Angabe, dort sind die Wochen abgeleitet.
 
 ## Saatmengen
 

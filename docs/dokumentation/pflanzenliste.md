@@ -1,6 +1,6 @@
 # Pflanzenliste
 
-Die Pflanzenliste enthält die Daten, mit denen die App rechnet: Familie, Zehrertyp, Termine, Abstände und Saatmengen.
+Die Pflanzenliste enthält die Daten, mit denen die App rechnet: Familie, Zehrertyp, Humuswert, Termine, Erntedauer, Abstände und Saatmengen.
 
 ![Pflanzenliste](images/pflanzenliste.png)
 
@@ -8,6 +8,7 @@ Die Pflanzenliste enthält die Daten, mit denen die App rechnet: Familie, Zehrer
 
 - **Suchen und sortieren:** Suchfeld nutzen oder auf eine Spaltenüberschrift klicken.
 - **Ändern:** Doppelklick auf Kulturdaten (Termine) oder Anbaudaten (Abstände, Mengen).
+- **Erntedauer:** Spalte „Ernte (Wochen)“ bei den Kulturdaten. So lange bleibt das Beet nach dem Erntebeginn belegt. Mehrjährige Pflanzen haben eine Standdauer, zum Beispiel „2 J“.
 - **Eigene Pflanze:** „Pflanze hinzufügen …“
 - **Löschen:** geht nur, wenn die Pflanze in keiner Tabelle steht.
 - **Orange:** Es sind keine Daten hinterlegt. Die Pflanze lässt sich einplanen, aber Termine oder Mengen fehlen.
@@ -36,12 +37,14 @@ Vorher sichert die App deine Pflanzenliste im Ordner `%APPDATA%\FruchtfolgeManag
 | Gänsefußgewächse | | Mangold, Rote Bete, Spinat, Winterspinat | | |
 | Gräser | Zuckermais | | | Winterroggen |
 | Knöterichgewächse | | | | Buchweizen |
-| Korbblütler | | Eisbergsalat, Endivie, Kopfsalat, Schwarzwurzel | | Tagetes |
+| Korbblütler | | Eisbergsalat, Endivie, Kopfsalat, Schwarzwurzel | Pflücksalat | Tagetes |
 | Kreuzblütler | Blumenkohl, Grünkohl, Rotkohl, Spitzkohl, Weißkohl | Kohlrabi, Pak Choi, Radies, Rettich | | Raps, Senf |
 | Kürbisgewächse | Gurke, Kürbis, Melone, Zucchini | | | |
-| Liliengewächse | Porree | Knoblauch, Steckzwiebel | Lauchzwiebel, Schnittlauch | |
+| Liliengewächse | Porree, Sommerporree | Knoblauch, Steckzwiebel | Lauchzwiebel, Schnittlauch | |
 | Nachtschattengewächse | Aubergine, Kartoffel, Paprika, Tomate | | | |
 | Schmetterlingsblütler | | | Bohne, Dicke Bohne, Erbse, Stangenbohne | Inkarnatklee, Klee, Lupine, Wicke, Winterwicke |
 | Wasserblattgewächse | | | | Phacelia |
+
+„Porree“ steht für Herbst- und Winterporree (Pflanzung Juni bis August), „Sommerporree“ für die Pflanzung im April und Mai.
 
 Die Familiennamen folgen der im Gartenbau üblichen Einteilung. Botanisch zählen Zwiebel und Porree heute zu den Amaryllisgewächsen, Spinat und Mangold zu den Fuchsschwanzgewächsen.

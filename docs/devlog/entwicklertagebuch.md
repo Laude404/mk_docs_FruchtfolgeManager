@@ -1,5 +1,15 @@
 # Entwicklertagebuch
 
+## 29-12-2026 – Version 0.1.4: Regeln, Erntedauer und Humus
+
+Verbesserungen aus meinem eigenen Test, bevor andere die App bekommen.
+
+- **Mehrere Kulturen pro Saison** mit neuen Regeln: volle Anbaupause nur nach Hauptkulturen, Starkzehrer frühestens nach 3 Jahren wieder, Kulturen über den Winter in beiden Jahren sichtbar
+- **Erntedauer** je Pflanze, für jedes Beet einstellbar
+- **Tab Regeln** mit Begründung und Quelle, ein rotes Ausrufezeichen in der Tabelle führt dorthin
+- **Tab Auswertung** mit Humus-Bilanz und Kompost-Vorschlag, siehe [Humus und Kompost](../dokumentation/auswertung.md)
+- Neue Pflanzen: Pflücksalat und Sommerporree
+
 ## 27-12-2026 – Funktionen für die Testversion fertig
 
 Seit dem letzten Eintrag wurde die App neu aufgebaut. Die früheren Bereiche „Fruchtfolge Verteilung“, „Beetplanung“ und „Zyklustabelle“ gibt es nicht mehr, ihre Aufgaben übernehmen Fruchtfolgetabelle und Saisonplanung.

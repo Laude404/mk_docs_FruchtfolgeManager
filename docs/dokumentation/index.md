@@ -11,6 +11,7 @@ Diese Seiten beschreiben die App, wie sie in die Testversion kommt.
 | ein Beet mehrmals im Jahr nutzen | [Mehrere Kulturen pro Saison](mehrere-kulturen.md) |
 | wissen, wie viele Pflanzen ich brauche | [Saisonplanung und PDF](saisonplanung.md) |
 | Termine und Aufgaben planen | [Arbeitskalender](arbeitskalender.md) |
+| wissen, ob mein Boden Kompost braucht | [Humus und Kompost](auswertung.md) |
 | Pflanzendaten ansehen oder ändern | [Pflanzenliste](pflanzenliste.md) |
 | speichern, öffnen, Tasten nachschlagen | [Projekte und Bedienung](projekte.md) |
 | verstehen, warum die App etwas vorschlägt | [Regeln der Fruchtfolge](regeln.md), [Quellen](quellen.md) |

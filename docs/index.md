@@ -4,7 +4,7 @@
 
 Der Fruchtfolgemanager ist eine kostenlose App für Windows. Du trägst ein, was auf welchem Beet wachsen soll. Die App schlägt passende Nachfolger vor und zeigt dir, wenn etwas nicht zusammenpasst, mit Begründung.
 
-![Fruchtfolgetabelle mit fünf Beeten](dokumentation/images/fruchtfolgetabelle.png)
+![Fruchtfolgetabelle mit neun Beeten](dokumentation/images/fruchtfolgetabelle.png)
 
 ## Was die App kann
 
@@ -12,9 +12,10 @@ Der Fruchtfolgemanager ist eine kostenlose App für Windows. Du trägst ein, was
 - **[Mischfrüchte finden](dokumentation/mischfrucht.md):** Partner für deine Hauptfrucht, mit Anordnung, Zeitpunkt und der Angabe, wie gut die Kombination belegt ist.
 - **[Mehrere Kulturen pro Saison](dokumentation/mehrere-kulturen.md):** Vor-, Haupt- und Nachkultur mit Monaten planen.
 - **[Mengen berechnen](dokumentation/saisonplanung.md):** Pflanzenzahl oder Saatgut je Beet, auch als PDF.
+- **[Humus und Kompost](dokumentation/auswertung.md):** sehen, ob ein Beet Humus verliert und wie viel Kompost es braucht.
 - **[Arbeiten im Blick behalten](dokumentation/arbeitskalender.md):** Termine und eigene Aufgaben, auch für den Kalender auf dem Handy.
 
-Pflanzendaten für 53 Kulturen sind enthalten. Du kannst sie ändern und eigene Pflanzen ergänzen.
+Pflanzendaten für 55 Kulturen sind enthalten. Du kannst sie ändern und eigene Pflanzen ergänzen.
 
 !!! info "Stand: Testversion in Vorbereitung"
     Die Testversion ist für Mitte Januar 2027 geplant. Der Download erscheint dann unter [Installation](dokumentation/installation.md). Wenn du mittesten möchtest, melde dich über [Mitmachen](mitmachen.md).

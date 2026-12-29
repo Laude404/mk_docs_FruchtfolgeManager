@@ -21,6 +21,7 @@ Rechts wählst du Tabellenblatt und Saison. Mit den Kästchen blendest du Rohdat
 | Reihen | Beetbreite ÷ Reihenabstand |
 | Pflanzen je Reihe | Beetlänge ÷ Abstand in der Reihe |
 | Saatgut | Saatmenge (g/m²) × Beetfläche |
+| Kompost | Liter je m² aus der [Auswertung](auswertung.md) × Beetfläche |
 
 Ist für einen Wert eine Spanne hinterlegt, rechnet die App mit dem kleineren Wert, bis du einen anderen wählst. Mischfrüchte teilen sich das Beet, siehe [Anordnung und Mengen](mischfrucht.md#anordnung-und-mengen).
 

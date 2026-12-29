@@ -16,13 +16,13 @@ Hier legst du fest, was in welcher Saison auf welchem Beet wächst.
 
 Beim Grundaufbau Kohl darf nur einer der beiden Starkzehrer ein Kreuzblütler sein. So kommen stark zehrende Kohlarten nur einmal in sechs Jahren auf dasselbe Beet. Kohlrabi, Pak Choi, Radies und Rettich sind ebenfalls Kreuzblütler, zählen aber als Mittelstarkzehrer. Achte bei ihnen selbst auf den Abstand.
 
-Den Namen eines Beets änderst du direkt in der Tabelle.
+Den Namen eines Beets änderst du direkt in der Tabelle. Darunter steht ab drei ausgefüllten Saisons, ob die Fruchtfolge [Humus verbraucht](auswertung.md).
 
 ## Pflanzen eintragen
 
 - In der ersten Saison stehen alle Gemüse zur Wahl, ab der zweiten nur noch passende Pflanzen.
 - Die nächste Saison lässt sich erst ausfüllen, wenn die vorherige eingetragen ist.
-- Einen unpassenden Eintrag erkennst du an der Farbe **Orange**. Den Grund siehst du, wenn du mit der Maus darauf zeigst.
+- Einen unpassenden Eintrag erkennst du an der Farbe **Orange** und einem **roten Ausrufezeichen**. Ein Klick darauf nennt den Grund, ein weiterer Klick öffnet die [Regel](regeln.md).
 - Kennt die App eine Pflanze nicht, meldet sie das. Neue Pflanzen legst du in der [Pflanzenliste](pflanzenliste.md) an.
 
 ## Mit Beeten arbeiten
