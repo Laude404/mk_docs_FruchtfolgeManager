@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-Stand: 28. Dezember 2026
+Stand: 30. Dezember 2026
 
 Diese Erklärung gilt für diese Webseite, die beiden Formulare und den Kontakt per E-Mail. Für die Windows-App gibt es eine eigene Seite: [Datenschutz in der App](datenschutz-app.md).
 
@@ -54,8 +54,8 @@ Die Formulare für Neuigkeiten, Rückmeldungen und Fehler laufen über **Google 
 
 ### Neuigkeiten und Tests
 
-- **Daten:** deine E-Mail-Adresse und ob du neue Versionen testen möchtest
-- **Zweck:** dir schreiben, wenn es eine neue Version gibt oder ich Tester suche. Testest du über den Microsoft Store, trage ich deine Adresse dort ein, damit du die App siehst. Vorher frage ich dich.
+- **Daten:** deine E-Mail-Adresse, ob du neue Versionen testen möchtest und, falls abweichend, die Adresse deines Microsoft-Kontos
+- **Zweck:** dir schreiben, wenn es eine neue Version gibt oder ich Tester suche. Testest du über den Microsoft Store, trage ich deine Adresse dort bei Microsoft ein, damit du die App siehst. Das mache ich nur, wenn du im Formular oder per E-Mail zugestimmt hast.
 - **Rechtsgrundlage:** deine Einwilligung, Art. 6 Abs. 1 lit. a DSGVO
 - **Speicherdauer:** bis du widerrufst oder ich die Benachrichtigungen einstelle
 
