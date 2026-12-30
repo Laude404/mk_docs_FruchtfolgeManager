@@ -17,8 +17,8 @@ Der Fruchtfolgemanager ist eine kostenlose App für Windows. Du trägst ein, was
 
 Pflanzendaten für 55 Kulturen sind enthalten. Du kannst sie ändern und eigene Pflanzen ergänzen.
 
-!!! info "Stand: Testversion in Vorbereitung"
-    Die Testversion ist für Mitte Januar 2027 geplant. Der Download erscheint dann unter [Installation](dokumentation/installation.md). Wenn du mittesten möchtest, melde dich über [Mitmachen](mitmachen.md).
+!!! info "Stand: Test im kleinen Kreis"
+    Die Testversion gibt es im Microsoft Store, zuerst nur für eingetragene Tester. So kommst du an die App: [Installation](dokumentation/installation.md). Wenn du mittesten möchtest, melde dich über [Mitmachen](mitmachen.md).
 
 [Zur Dokumentation](dokumentation/index.md){ .md-button .md-button--primary }
 [Mitmachen](mitmachen.md){ .md-button }

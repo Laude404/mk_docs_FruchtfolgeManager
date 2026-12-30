@@ -1,13 +1,8 @@
 # Ausblick
 
-## Bis zur Testversion
+## Während des Tests
 
-Bis Mitte Januar 2027 kommen keine neuen Funktionen dazu. Zuerst soll das Vorhandene zuverlässig laufen und leicht zu verstehen sein:
-
-- Installationsdatei für Windows
-- kleines Tutorial für die ersten Schritte
-- Menü „Hilfe“ mit Wegen für Rückmeldungen und Fehlermeldungen
-- Beispielprojekt zum Ausprobieren
+Die Testversion ist im Microsoft Store, zuerst nur für eingetragene Tester. Bis die ersten Rückmeldungen da sind, kommen keine neuen Funktionen dazu. Fehler werden gleich behoben.
 
 ## Danach
 

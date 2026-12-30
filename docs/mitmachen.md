@@ -8,7 +8,7 @@ Der Fruchtfolgemanager wird besser, wenn ihn Menschen mit unterschiedlichen Gär
 
 ## Testen
 
-Die Testversion ist für Mitte Januar 2027 geplant. Wenn du dabei sein oder über neue Versionen informiert werden möchtest, trag dich hier ein:
+Die Testversion gibt es im Microsoft Store, zuerst nur für eingetragene Tester. Wenn du dabei sein oder über neue Versionen informiert werden möchtest, trag dich hier ein:
 
 [Für Neuigkeiten und Tests eintragen](https://forms.gle/DAe22y2vE8WhStNR9){ .md-button }
 
@@ -20,7 +20,7 @@ Zur Testversion gibt es einen kurzen Fragebogen. Alle Fragen sind freiwillig. We
 
 [Zum Fragebogen](https://forms.gle/Qnhz9a9uVhLEJTBZA){ .md-button }
 
-Die Fragen beziehen sich auf die Testversion, die Mitte Januar 2027 erscheinen soll. Frei schreiben kannst du schon jetzt, auch per E-Mail oder unten als Kommentar.
+Die Fragen beziehen sich auf die Testversion. Frei schreiben kannst du auch per E-Mail oder unten als Kommentar.
 
 Beide Formulare laufen über Google. Deine E-Mail-Adresse wird getrennt von deinen Antworten gespeichert. Mehr dazu in der [Datenschutzerklärung](datenschutz.md#formulare).
 
